@@ -3,7 +3,7 @@
 - **Mã đề:** 08
 - **Họ tên: Vũ Trần Lâm**
 - **Lớp: CNNT2**
-- **Link repository:**
+- **Link repository: https://github.com/lam1115/HN_KS25_CNTT2_CTDL_GT_H01**
 - **Hệ điều hành (Windows/macOS):**
 - **Phiên bản Python (gõ `python --version`):**
 
